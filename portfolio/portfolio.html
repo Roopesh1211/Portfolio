@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Full Stack Developer Portfolio - Specialized in Java, Spring Boot, React, and RESTful APIs">
+    <title>Full Stack Developer | Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark/light mode">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Roopesh H S</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#snapshot" class="nav-link">Snapshot</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="particles" id="particles"></div>
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="profile-circle">
+                    <div class="neon-ring"></div>
+                    <div class="profile-image">
+                        <div class="profile-image">
+                       <img src="profile.jpg.jpg">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <h1 class="hero-title">Hi, I am Roopesh H S</h1>
+                <div class="typing-container">
+                    <span class="typing-text" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </div>
+                <div class="hero-cta">
+                    <a href="ROOPESH-H-S-FlowCV-Resume-20251129 (2).pdf" class="btn btn-primary" download>
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Contact Me
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- About Section -->
+<section id="about" class="about-section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container" data-reveal="bottom">
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        Hi, I'm a passionate <span class="highlight">Full Stack Developer</span> with a strong foundation in building modern web applications. As a recent graduate in Bachelor of computer application, I've dedicated myself to mastering both frontend and backend technologies to create seamless user experiences.
+                    </p>
+                    <p class="about-description">
+                        My journey into software development began with a curiosity about how things work behind the scenes. Through rigorous training, hands-on projects, and internships, I've developed expertise in <span class="highlight">Java, Spring Boot, React, and MySQL</span>. I thrive on solving complex problems and transforming ideas into functional, scalable applications.
+                    </p>
+                    <p class="about-description">
+                        What sets me apart is my commitment to <span class="highlight">continuous learning</span> and my ability to quickly adapt to new technologies. I approach every project with enthusiasm, attention to detail, and a growth mindset. Whether it's optimizing database queries or crafting intuitive user interfaces, I'm driven by the challenge of building solutions that make a difference.
+                    </p>
+                    <p class="about-closing">
+                        I'm eager to contribute to innovative teams, learn from experienced developers, and grow as a professional in the ever-evolving tech landscape. Let's build something amazing together!
+                    </p>
+                </div>                
+</section>
+    <!-- Developer Snapshot Section -->
+    <section id="snapshot" class="snapshot-section">
+        <div class="container">
+            <h2 class="section-title">Developer Snapshot</h2>
+            <div class="snapshot-grid">
+                <div class="flip-card" data-reveal="left">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fas fa-code"></i>
+                            <h3>Tech Stack Overview</h3>
+                            <p>Click to explore</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Tech Arsenal</h3>
+                            <ul>
+                                <li>Frontend: React, HTML, CSS, Bootstrap</li>
+                                <li>Backend: Java, Spring Boot</li>
+                                <li>Database: MySQL</li>
+                                <li>API: RESTful Services</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card" data-reveal="bottom">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fas fa-lightbulb"></i>
+                            <h3>Problem-Solving Ability</h3>
+                            <p>Click to explore</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Analytical Mind</h3>
+                            <ul>
+                                <li>Breaking complex problems into manageable solutions</li>
+                                <li>Data structures & algorithms expertise</li>
+                                <li>Debugging and optimization</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="flip-card" data-reveal="right">
+                    <div class="flip-card-inner">
+                        <div class="flip-card-front">
+                            <i class="fas fa-rocket"></i>
+                            <h3>Coding Philosophy</h3>
+                            <p>Click to explore</p>
+                        </div>
+                        <div class="flip-card-back">
+                            <h3>Core Principles</h3>
+                            <ul>
+                                <li>Clean, maintainable code</li>
+                                <li>Continuous learning</li>
+                                <li>User-centric development</li>
+                                <li>Collaborative teamwork</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-categories">
+                <div class="skill-category" data-reveal="left">
+                    <h3 class="category-title">Frontend</h3>
+                    <div class="hexagon-grid">
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-react"></i>
+                                <span>React</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-bootstrap"></i>
+                                <span>Bootstrap</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-reveal="bottom">
+                    <h3 class="category-title">Backend</h3>
+                    <div class="hexagon-grid">
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-java"></i>
+                                <span>Java</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fas fa-leaf"></i>
+                                <span>Spring Boot</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fas fa-server"></i>
+                                <span>REST API</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fas fa-database"></i>
+                                <span>MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category" data-reveal="right">
+                    <h3 class="category-title">Tools</h3>
+                    <div class="hexagon-grid">
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-git-alt"></i>
+                                <span>Git</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fab fa-github"></i>
+                                <span>GitHub</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fas fa-code-branch"></i>
+                                <span>Postman</span>
+                            </div>
+                        </div>
+                        <div class="hexagon-skill">
+                            <div class="hexagon">
+                                <i class="fas fa-terminal"></i>
+                                <span>VS Code</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card" data-reveal="left">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Full-stack e-commerce application with user authentication, product management, and payment integration.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-reveal="bottom">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-tasks"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Task Management System</h3>
+                        <p>Collaborative task tracking application with real-time updates, team collaboration, and progress monitoring.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">React</span>
+                            <span class="tech-badge">REST API</span>
+                            <span class="tech-badge">Bootstrap</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-reveal="right">
+                    <div class="project-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-blog"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" target="_blank" rel="noopener">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Blogging Platform</h3>
+                        <p>Dynamic blogging website with rich text editor, comment system, and user profile management.</p>
+                        <div class="project-tech">
+                            <span class="tech-badge">Java</span>
+                            <span class="tech-badge">Spring Boot</span>
+                            <span class="tech-badge">MySQL</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience-section">
+        <div class="container">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="experience-timeline">
+                <div class="experience-item" data-reveal="left">
+                    <div class="experience-left">
+                        <div class="company-logo">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <span class="experience-date">Sep 2025 - Feb 2026</span>
+                    </div>
+                    <div class="experience-right">
+                        <h3>Full Stack Developer Trainee</h3>
+                        <p class="company-name">Fortune Cloud technologies</p>
+                        <ul class="experience-details">
+                            <li>Developed responsive web applications using React and Spring Boot</li>
+                            <li>Implemented RESTful APIs for seamless frontend-backend communication</li>
+                            <li>Optimized database queries reducing response time by 40%</li>
+                            <li>Collaborated with cross-functional teams using Agile methodology</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="experience-item" data-reveal="right">
+                    <div class="experience-left">
+                        <div class="company-logo">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <span class="experience-date">April 2026 - july 2026</span>
+                    </div>
+                    <div class="experience-right">
+                        <h3>Full Stack internship</h3>
+                        <p class="company-name">Cravita technologies</p>
+                        <ul class="experience-details">
+                            <li>Built dynamic user interfaces using HTML, CSS, JavaScript, and Bootstrap</li>
+                            <li>Integrated third-party APIs for enhanced functionality</li>
+                            <li>Participated in code reviews and maintained version control with Git</li>
+                            <li>Created comprehensive documentation for project workflows</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Education Section -->
+    <section id="education" class="education-section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-grid">
+                <div class="education-card" data-reveal="left">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Degree</h3>
+                    <p class="degree">Bachelor of Computer Apllications</p>
+                    <p class="institution">Government Science College Hassan</p>
+                    <span class="year">2023 - 2025</span>
+                </div>
+                <div class="education-card" data-reveal="bottom">
+                    <div class="education-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>PUC</h3>
+                    <p class="degree">computer science, economics, Business Studies, Accountancy (CEBA)</p>
+                    <p class="institution">Golden Commerce PU College Hassan</p>
+                    <span class="year">2021 - 2022</span>
+                </div>
+                <div class="education-card" data-reveal="right">
+                    <div class="education-icon">
+                        <i class="fas fa-school"></i>
+                    </div>
+                    <h3>SSLC</h3>
+                    <p class="degree">Secondary School Education</p>
+                    <p class="institution">St Joseph's  High School</p>
+                    <span class="year">2020</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info" data-reveal="left">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>roopeshroopi0098@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 63636 21193</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bangalore, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="www.linkedin.com/in/roopesh2004" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Roopesh1211" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                    </div>
+                    <a href="https://wa.me/916363621193" class="whatsapp-btn" target="_blank" rel="noopener">
+                        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                    </a>
+                </div>
+                <form class="contact-form" id="contact-form" data-reveal="right">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="name-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                        <span class="error-message" id="message-error"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Full Stack Developer Portfolio. All rights reserved.</p>
+            <p>Built with passion using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <!-- Certificate Modal -->
+    <div id="cert-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
